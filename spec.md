@@ -21,16 +21,19 @@ Data BTC cấp đã dùng (nếu có — không commit nguyên file): `answers.c
 
 | Hướng | Bao nhiêu người gặp | Bao nhiêu lần / tháng | Mỗi lần tốn gì | Impact / tháng | Làm kịp không | Chọn? |
 |---|---|---|---|---|---|---|
-| A1 · Báo cáo "lớp đang kẹt gì" cho coach/giảng viên trước buổi | số coach/giảng viên: __ *(nhóm xác nhận)*; học viên hưởng lợi gián tiếp: 721 tài khoản (`data/DATA_CARD.md`) | __ *(nhóm xác nhận)* | __ phút tổng hợp tay *(nhóm xác nhận, chưa phỏng vấn)* | __ *(chưa tính được)* | Có: bản chạy thử và web đã chạy (§4) | Chọn |
-| A1 · Trợ giảng hỏi–đáp dưới video cho học viên | học viên; số __ *(nhóm xác nhận)* | __ *(nhóm xác nhận)* | __ *(nhóm xác nhận)* | __ | Chưa đánh giá | Loại |
-| A2 · Trợ lý Discord (logistics, câu hỏi lặp) | __ *(nhóm xác nhận)* | __ | __ | __ | Chưa đánh giá | Loại |
+| A1 · Báo cáo "lớp đang kẹt gì" cho coach/giảng viên trước buổi | 10 coach *(tự ước tính, kịch bản cơ sở trong `cost/personas.yaml`; thấp 5 · cao 20)*; 3/3 Lab Coach phỏng vấn gặp ít nhất một phần (`evidence/summary.md` §2); học viên hưởng lợi gián tiếp: 721 tài khoản (`data/DATA_CARD.md`) | 13 lần / coach (trung bình điểm giữa của 3 phỏng vấn: 12–15, 15–18, 8–10) | 26,7 phút chuẩn bị (trung bình điểm giữa: 25–30, 30–40, 15–20 phút) | ≈ 3.467 phút ≈ 57,8 giờ coach (cận trên, xem dưới bảng) | Có: bản chạy thử và web đã chạy (§4) | Chọn |
+| A1 · Trợ giảng hỏi–đáp dưới video cho học viên | học viên; chưa đo | chưa đo | chưa đo | không tính được (không có câu chữ chat để đo) | Chưa đánh giá | Loại |
+| A2 · Trợ lý Discord (logistics, câu hỏi lặp) | chưa đo | chưa đo | chưa đo | không tính được (không có data hay người dùng) | Chưa đánh giá | Loại |
 
-- **Impact / tháng** của hướng chọn = __ người × __ lần × __ phút = __ — chưa có thừa số nào có nguồn; nhóm điền sau phỏng vấn coach, nếu không thì ghi *(tự ước tính)*. Số có nguồn trong repo: 13 bài có data trong 05–25/11/2026 (`data/DATA_CARD.md`), tức mỗi bài một lần coach cần chọn kiến thức ôn.
+- **Impact / tháng** của hướng chọn = 10 người *(tự ước tính)* × 13 lần × 26,7 phút ≈ **3.467 phút ≈ 57,8 giờ coach / tháng** (≈ 5,8 giờ / coach). Kịch bản thấp 5 coach ≈ 28,9 giờ · cao 20 coach ≈ 115,6 giờ.
+  - Nguồn: số lần và số phút lấy từ phỏng vấn 3 Lab Coach (`evidence/interviews/P1.md`–`P3.md`, câu 4–5), lấy điểm giữa từng khoảng rồi trung bình; số coach chưa có nguồn nên dùng 5 / 10 / 20 của `cost/personas.yaml` *(tự ước tính)*.
+  - Đây là **cận trên**: số phút là toàn bộ thời gian chuẩn bị, gồm cả việc LearningPulse không thay được (chạy thử Lab, kiểm môi trường — P3). Phần tiết kiệm thật là bước tổng hợp tín hiệu, mà P1 và P2 nói là tốn thời gian nhất; nhóm chưa đo được bước này chiếm bao nhiêu phút.
+  - Số có nguồn khác trong repo: 13 bài có data trong 05–25/11/2026 (`data/DATA_CARD.md`), tức mỗi bài một lần coach cần chọn kiến thức ôn.
 - Hướng ĐÃ LOẠI + vì sao (giữ lại, đừng xoá): *(nhóm xác nhận lý do; các dòng dưới là căn cứ có trong repo)*
   - Trợ giảng hỏi–đáp: data chat chỉ gắn tới module (1.259/1.260 dòng `chat` trống `lesson_id`) và không có câu chữ học viên, nên không đo được chất lượng trả lời; `docs/learningpulse-design.md` cũng loại chat tự do vì rủi ro prompt injection.
   - Trợ lý Discord: nhóm không có data hay người dùng cho hướng này trong repo.
   - Không làm trong lát cắt (design): gửi tin hay ghi vào LMS, xem hoặc xếp hạng từng học viên, nhiều agent.
-- Số lần / tháng của từng kiểu người dùng (dùng cho persona ở §8): chưa đo. Giả định dùng cho mô phỏng chi phí: lab coach — 1 lượt cho mỗi bài trước buổi học, số bài / tháng __ *(tự ước tính)*; giảng viên — __ lượt / tháng *(tự ước tính)*.
+- Số lần / tháng của từng kiểu người dùng (dùng cho persona ở §8): lab coach 8–18 lần / tháng (phỏng vấn P1–P3; P3 8–10, P1 12–15, P2 15–18); giảng viên chưa phỏng vấn nên chưa đo. Mô phỏng chi phí `simulate-1` chạy trước phỏng vấn với persona 4 / 8 / 16 phiên / tháng *(tự ước tính)*; khoảng này gần với số phỏng vấn nên nhóm giữ nguyên lượt đã chạy, không chạy lại.
 
 ## §3. Giải pháp tương tự *(guide 2.1)*
 - Chưa khảo sát sản phẩm cụ thể nào (repo không có tài liệu về sản phẩm tương tự; nhóm không bịa). Nhóm điền khi thử xong: [sản phẩm]: một điều đáng học · một điều đáng né · mình khác gì *(nhóm xác nhận)*.

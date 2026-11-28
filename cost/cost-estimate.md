@@ -33,9 +33,9 @@ Chi phí / task thành công = chi phí trung bình mỗi phiên ÷ tỉ lệ đ
 
 ## 3. So với impact
 
-- Impact / người / tháng (`spec.md` §2): __ *(chờ nhóm điền số coach × lần × phút ở §2)*
+- Impact / người / tháng (`spec.md` §2): ≈ 13 lần × 26,7 phút ≈ **5,8 giờ coach** (cận trên — toàn bộ thời gian chuẩn bị, từ phỏng vấn 3 Lab Coach)
 - Chi phí / người / tháng (cơ sở, model `lfm3-1.7b`): $0.0114 · (`claude-sonnet-5.5`: $0.5172)
-- **Kết luận một dòng — đáng làm không:** chi phí model gần như không đáng kể (< $1 / coach / tháng kể cả model mạnh); câu hỏi quyết định là **chất lượng** (tỉ lệ đạt) và giờ công coach duyệt, không phải tiền model. Lượt 2 mới đạt 75% (< chuẩn 90%) → **iterate**: chưa đủ tốt để coach tin dùng, dù chi phí không phải rào cản. *(Impact §2 chờ nhóm điền số.)*
+- **Kết luận một dòng — đáng làm không:** chi phí model gần như không đáng kể (< $1 / coach / tháng kể cả model mạnh); câu hỏi quyết định là **chất lượng** (tỉ lệ đạt) và giờ công coach duyệt, không phải tiền model. Lượt 2 mới đạt 75% (< chuẩn 90%) → **iterate**: chưa đủ tốt để coach tin dùng, dù chi phí không phải rào cản. So với impact ≈ 5,8 giờ coach / người / tháng (cận trên), chi phí model $0.0114 / người / tháng là không đáng kể.
 
 ## 4. *(Muốn sâu hơn, không bắt buộc)*
 
