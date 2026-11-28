@@ -38,4 +38,4 @@ Các kiểu hành vi trong data (theo `data/DATA_CARD.md`, mục Giới hạn):
 ## 5. Giới hạn của data
 
 Data cho biết học viên trả lời sai ở đâu, không cho biết vì sao. Mẫu mỏng (70/160 KC dưới 10 lượt chấm) và lệch về học viên tích cực (173 người có dòng trong `answers` so với 721 tài khoản).
-→ Hướng kiểm lại: trao đổi với Lab Coach về cách họ đang chọn nội dung ôn trước buổi học.
+→ Đã kiểm lại bằng phỏng vấn 3 Lab Coach (`evidence/interviews/P1.md`–`P3.md`); đối chiếu ở `evidence/summary.md` §4.

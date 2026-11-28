@@ -7,15 +7,15 @@ Track: [x] A · [ ] B · [ ] C · [ ] D · [ ] E — bài toán: A1 (`tracks/tra
 Data BTC cấp đã dùng (nếu có — không commit nguyên file): `answers.csv`, `chat.csv` và các bảng nạp cùng (`events`, `completed_items`, …); chỉ dùng số tổng hợp, mô tả ở `data/DATA_CARD.md`
 
 ## §0. Hiện tại việc này diễn ra thế nào *(guide 1.1)*
-- Luồng hiện tại *(giả thuyết từ `canvas.md` dòng 3; nhóm chưa phỏng vấn nên chưa xác nhận, chưa có ảnh chụp)*: (1) coach chọn bài sắp dạy; (2) mở kết quả pre-class của lớp; (3) tự tổng hợp xem học viên sai ở đâu; (4) chọn kiến thức giảng lại; (5) chuẩn bị cách giảng. Bước 3–4 là chỗ nhóm cho là vướng *(nhóm xác nhận)*.
-- Công cụ / AI đang dùng cho việc này: chưa kiểm.
+- Luồng hiện tại *(giả thuyết từ `canvas.md` dòng 3; phỏng vấn 3 Lab Coach cho thấy thực tế coach đọc tài liệu Lab, lướt câu hỏi Discord, chạy thử Lab rồi tự đoán chỗ học viên vướng — `evidence/interviews/P1–P3.md`; chưa có ảnh chụp)*: (1) coach chọn bài sắp dạy; (2) mở kết quả pre-class của lớp; (3) tự tổng hợp xem học viên sai ở đâu; (4) chọn kiến thức giảng lại; (5) chuẩn bị cách giảng. Bước 3–4 là chỗ nhóm cho là vướng *(nhóm xác nhận)*.
+- Công cụ / AI đang dùng cho việc này: Discord, LMS, GitHub, ghi chú cá nhân, trao đổi với coach khác; P1 đôi khi dùng AI tổng hợp, P3 dùng Claude Code (`evidence/summary.md` §2).
 
 ## §1. Người dùng & bằng chứng *(guide 1.1, 1.2)*
 - Người dùng chính: giảng viên và lab coach AI20K (`canvas.md` dòng 2).
 - Việc họ cố làm xong: chọn kiến thức cần giảng lại trong buổi học sắp tới, dựa trên kết quả pre-class của lớp.
-- Hôm nay họ giải bằng gì, hỏng ở đâu, vì sao chưa bỏ: chưa kiểm, chưa phỏng vấn ai (`evidence/summary.md` §1–§2). Data chỉ cho biết học viên sai ở đâu, không cho biết coach đang làm gì.
-- Pain: giảng viên và lab coach tổng hợp kết quả học tập trước buổi học khó, khó xác định kiến thức học viên chưa hiểu, nên khó chọn nội dung giảng lại (`canvas.md` dòng 3). Hậu quả: buổi ôn có thể lệch trọng tâm *(giả thuyết, chưa kiểm với người dùng)*.
-- Bằng chứng — số chính (`evidence/summary.md`, `evidence/data-mining.md`): 424/2.478 lượt lần đầu sai (17,11%); chỉ 90/160 KC có ≥10 lượt chấm (56,25%); Day05 `ai_product_canvas` sai 12/15 (80%). Kết luận: data chỉ ra được KC sai nhiều và cho thấy hơn 40% KC chưa đủ mẫu để kết luận; nguồn đạt ngưỡng duy nhất là đào data. Phỏng vấn (0/3) và khảo sát (n = 0) chưa làm.
+- Hôm nay họ giải bằng gì, hỏng ở đâu, vì sao chưa bỏ: tự tổng hợp từ Discord, LMS, GitHub và hỏi trực tiếp trong Lab, mất 15–40 phút/lần; 3/3 coach từng ôn lệch trọng tâm; chưa bỏ vì dữ liệu nằm nhiều chỗ chưa gom được (P1), lịch dày không có thời gian thử công cụ mới (P2), thấy cách hiện tại ổn (P3) (`evidence/summary.md` §2).
+- Pain: giảng viên và lab coach tổng hợp kết quả học tập trước buổi học khó, khó xác định kiến thức học viên chưa hiểu, nên khó chọn nội dung giảng lại (`canvas.md` dòng 3). Hậu quả: buổi ôn có thể lệch trọng tâm — 3/3 Lab Coach phỏng vấn kể từng gặp (`evidence/interviews/P1–P3.md`, câu 6).
+- Bằng chứng — số chính (`evidence/summary.md`, `evidence/data-mining.md`): 424/2.478 lượt lần đầu sai (17,11%); chỉ 90/160 KC có ≥10 lượt chấm (56,25%); Day05 `ai_product_canvas` sai 12/15 (80%). Kết luận: data chỉ ra được KC sai nhiều và cho thấy hơn 40% KC chưa đủ mẫu để kết luận; nguồn đạt ngưỡng: đào data và phỏng vấn 3 Lab Coach (khoảng 20:00 27/11, sau khi có data). Phỏng vấn: 2/3 gặp pain ở bước tổng hợp, 1/3 một phần; 8–18 lần/tháng, 15–40 phút/lần. Khảo sát (n = 0) chưa làm.
 
 ## §2. Impact & quyết định chọn *(guide 1.3)*
 
